@@ -1,14 +1,15 @@
 # Pizza-Sales-Analysis-MySQL-Project
 
 
-*📌 Project Overview*
+📌 **Project Overview**
 
 The Pizza Sales Analysis project is an end-to-end SQL project developed using MySQL to analyze pizza sales data and generate meaningful business insights.
 The project involves creating a relational database, designing tables, and performing SQL analysis to understand sales performance, revenue trends, product popularity, and customer ordering behavior.
 The main objective is to solve real-world business questions using SQL and demonstrate practical data analysis skills.
 
 
-🎯 Project Objectives
+🎯 **Project Objectives**
+
 •	Analyze overall business performance.
 •	Calculate total revenue, total orders, pizzas sold, and average order value.
 •	Identify the best-selling and worst-performing pizzas.
@@ -19,7 +20,8 @@ The main objective is to solve real-world business questions using SQL and demon
 •	Understand customer ordering and basket-size patterns.
 
 
-🛠️ Tools & Technologies
+🛠️ **Tools & Technologies**
+
 Tool / Technology	Purpose
 MySQL	Database management
 SQL	Data analysis and querying
@@ -27,7 +29,8 @@ MySQL Workbench	Writing and executing SQL queries
 CSV Files	Dataset storage and import
 
 
-📂 Project Structure
+📂 **Project Structure**
+
 Pizza-Sales-Analysis/
 │
 ├── Dataset/
@@ -43,7 +46,8 @@ Pizza-Sales-Analysis/
 └── README.md
 
 
-📊 Business Questions Solved
+📊 **Business Questions Solved**
+
 Solved 12 business questions using SQL, covering different aspects of pizza sales performance.
 1. Overall Sales Performance
 1.	What are the overall total revenue, total orders, total pizzas sold, and average order value?
@@ -63,8 +67,9 @@ Solved 12 business questions using SQL, covering different aspects of pizza sale
 12.	What percentage of orders contain 1, 2, or 3+ pizzas, and how does the average order value differ across those basket sizes?
 
 
-💻 SQL Concepts & Techniques Used
-SQL Concepts             	Application
+💻 **SQL Concepts & Techniques Used**
+
+**SQL Concepts**             	**Application**
 CREATE DATABASE        - 	Creating the database
 CREATE TABLE           - 	Designing database tables
 SELECT	               -  Retrieving data
@@ -82,7 +87,8 @@ LAG()	                 -  Calculating previous-month revenue
 DATE Functions         - 	Analyzing monthly, quarterly, and hourly trends
 
 
-📈 Business Insights
+**📈 Business Insights**
+
 This analysis helps identify:
 •	Overall revenue and sales performance.
 •	Pizza categories contributing the highest revenue.
