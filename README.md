@@ -1,7 +1,8 @@
 # Pizza-Sales-Analysis-MySQL-Project
 
 
-📌 Project Overview
+*📌 Project Overview*
+
 The Pizza Sales Analysis project is an end-to-end SQL project developed using MySQL to analyze pizza sales data and generate meaningful business insights.
 The project involves creating a relational database, designing tables, and performing SQL analysis to understand sales performance, revenue trends, product popularity, and customer ordering behavior.
 The main objective is to solve real-world business questions using SQL and demonstrate practical data analysis skills.
