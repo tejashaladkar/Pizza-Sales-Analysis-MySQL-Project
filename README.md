@@ -32,18 +32,29 @@ CSV Files	Dataset storage and import
 📂 **Project Structure**
 
 Pizza-Sales-Analysis/
+
 │
+
 ├── Dataset/
+
 │   ├── orders.csv
+
 │   ├── order_details.csv
+
 │   ├── pizzas.csv
+
 │   └── pizza_types.csv
+
 │
 ├── SQL/
+
 │   ├── 01_Database_and_Table_Creation.sql
+
 │   └── 02_Pizza_Sales_Analysis.sql
+
 │
 └── README.md
+
 
 
 📊 **Business Questions Solved**
